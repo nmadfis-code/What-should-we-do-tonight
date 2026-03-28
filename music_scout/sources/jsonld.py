@@ -35,9 +35,13 @@ def parse_datetime(value: str | None) -> datetime | None:
 
     normalized = value.replace("Z", "+00:00")
     try:
-        return datetime.fromisoformat(normalized)
+        parsed = datetime.fromisoformat(normalized)
     except ValueError:
         return None
+    if parsed.tzinfo is None:
+        # Some event sources emit local datetimes without offsets.
+        parsed = parsed.replace(tzinfo=datetime.now().astimezone().tzinfo)
+    return parsed
 
 
 def iter_jsonld_items(blob: object) -> list[dict]:
