@@ -1,0 +1,75 @@
+title = "Local Live Music Scout (Monterey / Carmel)"
+region = "Monterey / Carmel"
+
+# Monterey / Carmel starter set using real venue and listing pages.
+# The built-in JSON-LD adapter works best when pages expose schema.org Event
+# data in script tags. Some of these sites may eventually benefit from custom
+# parsers, but this list gives the project realistic local coverage now.
+
+[[source]]
+name = "Golden State Theatre"
+kind = "venue_jsonld"
+url = "https://goldenstatetheatre.com/"
+city = "Monterey"
+venue = "Golden State Theatre"
+
+[[source]]
+name = "Sunset Center Event Calendar"
+kind = "venue_jsonld"
+url = "https://www.sunsetcenter.org/event-calendar/"
+city = "Carmel-by-the-Sea"
+venue = "Sunset Center"
+
+[[source]]
+name = "Folktale Winery Events"
+kind = "venue_jsonld"
+url = "https://www.folktalewinery.com/events-calendar/"
+city = "Carmel"
+venue = "Folktale Winery"
+
+[[source]]
+name = "Pearl Hour"
+kind = "venue_jsonld"
+url = "https://www.pearlhour.com/"
+city = "Monterey"
+venue = "Pearl Hour"
+
+[[source]]
+name = "Barmel Live Music"
+kind = "venue_jsonld"
+url = "https://barmel.com/eventscalendar/live-music-at-barmel"
+city = "Carmel-by-the-Sea"
+venue = "Barmel"
+
+[[source]]
+name = "Cibo Monterey"
+kind = "venue_jsonld"
+url = "https://cibo.com/monterey_restaurants/about_2cibo.htm"
+city = "Monterey"
+venue = "Cibo Ristorante Italiano"
+
+[[source]]
+name = "Eventbrite Monterey Music"
+kind = "eventbrite_jsonld"
+url = "https://www.eventbrite.com/b/ca--monterey/music/"
+city = "Monterey"
+
+[[source]]
+name = "Bandsintown Monterey"
+kind = "bandsintown_jsonld"
+url = "https://www.bandsintown.com/c/monterey-ca"
+city = "Monterey"
+
+[[source]]
+name = "Songkick Golden State Theatre"
+kind = "songkick_jsonld"
+url = "https://www.songkick.com/venues/4729-golden-state-theatre"
+city = "Monterey"
+venue = "Golden State Theatre"
+
+[[source]]
+name = "Songkick Sly McFly's"
+kind = "songkick_jsonld"
+url = "https://www.songkick.com/venues/31376-sly-mcflys"
+city = "Monterey"
+venue = "Sly McFly's"
