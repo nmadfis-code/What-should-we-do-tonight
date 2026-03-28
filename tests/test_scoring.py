@@ -23,6 +23,27 @@ class ScoreEventTests(unittest.TestCase):
         scored = score_event(event, now=datetime.fromisoformat("2026-03-27T12:00:00-07:00"))
 
         self.assertGreater(scored.score, 100)
+        self.assertTrue(scored.is_live_music)
+
+    def test_score_event_rejects_non_music_event(self) -> None:
+        event = CanonicalEvent(
+            title="Yoga in the Vines",
+            artist="",
+            start_at=datetime.fromisoformat("2026-03-29T10:00:00-07:00"),
+            venue="Folktale Winery",
+            city="Carmel",
+            url="https://example.com/yoga",
+            description="Morning yoga class in the vineyard with a glass of wine afterward.",
+            sources=["Venue Site"],
+            genres=["unknown"],
+            sample_links={"spotify": "https://open.spotify.com/search/yoga+in+the+vines"},
+            confidence=0.45,
+        )
+
+        scored = score_event(event, now=datetime.fromisoformat("2026-03-27T12:00:00-07:00"))
+
+        self.assertFalse(scored.is_live_music)
+        self.assertLess(scored.music_score, 0)
 
 
 if __name__ == "__main__":

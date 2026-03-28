@@ -40,4 +40,6 @@ class CanonicalEvent:
     genres: list[str] = field(default_factory=list)
     sample_links: dict[str, str] = field(default_factory=dict)
     confidence: float = 0.0
+    music_score: float = 0.0
+    is_live_music: bool = False
     score: float = 0.0
